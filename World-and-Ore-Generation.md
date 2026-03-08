@@ -4,7 +4,7 @@ This page lists the ores and world features (such as oil) and their respective s
 
 ## Lead Ore
 
-0.00% chance to discard on air exposure, 12 blocks per vein, 5 veins per chunk. Spawns uniformly between y-level 80 and -15, inclusive.
+0.00% chance to discard on air exposure, up to 23 blocks per vein, 5 veins per chunk. Spawns uniformly between y-level 80 and -15, inclusive.
 ### Configured Feature Settings
 ```json
     "discard_chance_on_air_exposure": 0.0,
@@ -35,7 +35,7 @@ This page lists the ores and world features (such as oil) and their respective s
 
 ## Lithium Ore
 
-0.00% chance to discard on air exposure, 7 blocks per vein, 3 veins per chunk. Spawns uniformly between y-level -5 and -63, inclusive.
+0.00% chance to discard on air exposure, up to 10 blocks per vein, 3 veins per chunk. Spawns uniformly between y-level -5 and -63, inclusive.
 ### Configured Feature Settings
 ```json
     "discard_chance_on_air_exposure": 0.0,
@@ -66,7 +66,7 @@ This page lists the ores and world features (such as oil) and their respective s
 
 ## Nickel Ore
 
-0.00% chance to discard on air exposure, 10 blocks per vein, 5 veins per chunk. Spawns uniformly between y-level 20 and -63, inclusive.
+0.00% chance to discard on air exposure, up to 16 blocks per vein, 5 veins per chunk. Spawns uniformly between y-level 20 and -63, inclusive.
 ### Configured Feature Settings
 ```json
     "discard_chance_on_air_exposure": 0.0,
